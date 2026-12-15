@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mitalicyber.roadracer",
+      "sha256_cert_fingerprints":
+        ["97:18:1A:15:F4:5D:07:3D:18:61:84:3E:74:68:27:74:A0:F3:47:78:38:15:F9:A2:61:45:3A:1D:55:E4:43:AA"]
+    }
+  }
+]
